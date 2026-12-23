@@ -1,0 +1,17 @@
+node_modules
+dist
+.env*
+!.env.example
+test-results
+supabase/.temp
+supabase/.branches
+coverage/
+playwright-report/
+blob-report/
+.vercel/
+*.log
+*.tsbuildinfo
+*.pem
+*.key
+.DS_Store
+Thumbs.db
